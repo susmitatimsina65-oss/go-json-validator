@@ -29,3 +29,8 @@ func main() {
 		}
 	}
 }
+
+func validateBytes(data []byte) error {
+	var v interface{}
+	return json.Unmarshal(data, &v)
+}
