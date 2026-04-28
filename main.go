@@ -23,9 +23,9 @@ func main() {
 	}
 	for _, path := range os.Args[1:] {
 		if err := validate(path); err != nil {
-			fmt.Printf("INVALID %s: %v\n", path, err)
+			fmt.Printf("✗ %s: %v\n", path, err)
 		} else {
-			fmt.Printf("VALID   %s\n", path)
+			fmt.Printf("✓ %s\n", path)
 		}
 	}
 }
